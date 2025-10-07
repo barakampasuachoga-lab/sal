@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club United FC</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #0a2647, #144272);
+      color: white;
+      min-height: 100vh;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 1.8em;
+      color: #00eaff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00eaff;
+      border-bottom: 2px solid #00eaff;
+      padding-bottom: 3px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: url('https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1350&q=80') center/cover;
+    }
+
+    .hero h2 {
+      font-size: 2.5em;
+      color: #fff;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .form-section {
+      background: rgba(0, 0, 0, 0.7);
+      max-width: 450px;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0px 0px 15px #00eaff;
+    }
+
+    .form-section h3 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #00eaff;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 1em;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #00eaff;
+      border: none;
+      border-radius: 8px;
+      color: black;
+      font-size: 1em;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #00c3d9;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #06142e;
+      margin-top: 40px;
+      color: #bbb;
+    }
+
+    .mpesa {
+      text-align: center;
+      margin-top: 25px;
+    }
+
+    .mpesa a {
+      text-decoration: none;
+      color: #00ff88;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🏆 Club United FC</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#mpesa">M-Pesa Payment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Club United FC</h2>
+    <p>Where passion meets excellence on the field!</p>
+  </section>
+
+  <section class="form-section">
+    <h3>Player Registration Form</h3>
+    <form id="registerForm">
+      <input type="text" placeholder="Enter your full name" required>
+      <input type="tel" placeholder="Phone number (e.g. 07...)" required>
+      <input type="number" placeholder="Your age" required>
+      <input type="password" placeholder="Create password" required>
+      <button type="submit">Register</button>
+    </form>
+
+    <div class="mpesa" id="mpesa">
+      <p>💳 Pay your registration fee via <a href="#">M-Pesa</a></p>
+    </div>
+  </section>
+
+  <section id="about" style="text-align:center; padding:40px;">
+    <h2>About Us</h2>
+    <p>Club United FC is a community-based football team built on discipline, teamwork, and talent development. We aim to nurture players to professional levels while promoting unity and sportsmanship.</p>
+  </section>
+
+  <section id="contact" style="text-align:center; padding:40px;">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: +254 705035887</p>
+    <p>📧 Email: clubunitedfc@gmail.com</p>
+    <p>📍 Location: Ziani, Chonyi</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Club United FC | Designed with ❤ by Baraka</p>
+  </footer>
+
+  <script>
+    document.getElementById("registerForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      alert("🎉 Registration successful! Welcome to Club United FC!");
+    });
+  </script>
+
+</body>
+</html>
